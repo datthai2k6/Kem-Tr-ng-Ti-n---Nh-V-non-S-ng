@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  --kt-green: #5E9C4F;
+  --kt-deep: #3C7424;
+  --kt-com: #78A044;
+  --kt-cream: #FCF8D0;
+  --kt-kraft: #E4D8C0;
+  --kt-aged-kraft: #B0A494;
+  --kt-paper: #F7F3EE;
+  --kt-torn: #F5F0ED;
+  --kt-ink: #1F2419;
+  --kt-muted: #5D6556;
+  --kt-line: #D9D2C4;
+  --kt-matcha: #92A43A;
+  --kt-forest: #3C4830;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--kt-green);
+    color: var(--kt-ink);
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: "Montserrat", "Arial Black", sans-serif;
+}
+
+.font-condensed {
+  font-family: "Anton", "Impact", sans-serif;
+}
+
+.font-script {
+  font-family: "Dancing Script", cursive;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.kt-headline-shadow {
+  text-shadow: 3px 3px 0 var(--kt-deep);
+}
+
+.kt-card-shadow {
+  box-shadow: 0 10px 28px rgba(31, 36, 25, 0.16), 0 2px 6px rgba(31, 36, 25, 0.08);
+}
+
+.kt-sticker-cutout {
+  filter: drop-shadow(0 0 0 #ffffff)
+    drop-shadow(2px 0 0 #ffffff)
+    drop-shadow(-2px 0 0 #ffffff)
+    drop-shadow(0 2px 0 #ffffff)
+    drop-shadow(0 -2px 0 #ffffff)
+    drop-shadow(0 6px 10px rgba(31, 36, 25, 0.24));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes ktGoldSweep {
+  0% {
+    transform: translate3d(-135%, 0, 0) skewX(-22deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.72;
+  }
+  42% {
+    transform: translate3d(165%, 0, 0) skewX(-22deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(165%, 0, 0) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+.kt-gold-sheen::after {
+  content: "";
+  position: absolute;
+  inset: -40% 0;
+  width: 38%;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(243, 196, 91, 0.22) 45%,
+    rgba(252, 248, 208, 0.36) 50%,
+    rgba(243, 196, 91, 0.18) 55%,
+    transparent 100%
+  );
+  animation: ktGoldSweep 6.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kt-gold-sheen::after {
+    animation: none;
+    display: none;
+  }
+}
+
+

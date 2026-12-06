@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kem Tràng Tiền Visual Identity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Dancing+Script:wght@500;700&family=Anton&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+:root{
+  /* Layout: reference sheet, numbered sections, paper page with the brand green as the one strong field */
+  --green:#5E9C4F;
+  --deep:#3C7424;
+  --cream:#FCF8D0;
+  --kraft:#E4D8C0;
+  --paper:#F7F3EE;
+  --ink:#1F2419;
+  --muted:#5D6556;
+  --line:#D9D2C4;
+  --display:"Montserrat", "Arial Black", Arial, sans-serif;
+  --body:"Montserrat", Arial, Helvetica, sans-serif;
+  --script:"Dancing Script", "Brush Script MT", cursive;
+  --condensed:"Anton", "Impact", "Arial Narrow", sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6}
+a{color:var(--deep)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{background:var(--green);color:#fff;position:relative;padding:56px 0 72px;overflow:hidden}
+header.top canvas{position:absolute;left:0;bottom:-1px;width:100%;height:28px;display:block}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin:0 0 10px}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(32px,5vw,54px);line-height:1.05;margin:0 0 8px;text-transform:uppercase;text-wrap:balance;color:var(--cream);text-shadow:4px 4px 0 var(--deep)}
+.tag{font-family:var(--script);font-size:clamp(26px,3.4vw,36px);margin:4px 0 22px;color:#fff}
+.intro{max-width:66ch;margin:0;font-size:15px;color:#F2F7EE}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:28px}
+.fact{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:6px;padding:12px 14px}
+.fact b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.8;font-weight:700}
+.fact span{font-weight:700;font-size:15px}
+
+section{padding:48px 0 8px}
+.sec-h{display:flex;gap:14px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:22px}
+.sec-h .n{font-family:var(--display);font-weight:900;font-size:14px;color:var(--green)}
+h2{font-family:var(--display);font-weight:800;font-size:24px;margin:0;text-transform:uppercase;letter-spacing:.02em;text-wrap:balance}
+h3{font-family:var(--display);font-weight:700;font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.note{background:#fff;border-left:4px solid var(--green);padding:12px 16px;border-radius:0 6px 6px 0;font-size:14px;color:var(--muted);max-width:none}
+.note strong{color:var(--ink)}
+
+/* swatches */
+.sw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.sw{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.chip{height:96px;position:relative}
+.chip.lg{height:140px}
+.sw .meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:2px;flex:1}
+.sw .name{font-weight:800;font-size:14px}
+.sw code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.sw .role{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.45}
+.copy{margin-top:8px;align-self:flex-start;font:600 12px var(--body);background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:3px 9px;cursor:pointer;color:var(--ink)}
+.copy:hover{background:var(--kraft)}
+.group-label{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:26px 0 10px}
+.ratio{display:flex;height:34px;border-radius:6px;overflow:hidden;border:1px solid var(--line);margin:8px 0 6px}
+.ratio div{display:flex;align-items:center;padding-left:10px;font-size:12px;font-weight:700}
+.legend{font-size:12.5px;color:var(--muted)}
+
+/* type */
+.type-row{display:grid;grid-template-columns:220px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.type-row:last-child{border-bottom:0}
+.type-row .lbl h3{margin-bottom:4px}
+.type-row .lbl p{font-size:13px;color:var(--muted);margin:0 0 4px}
+.status{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:20px;margin-bottom:6px}
+.status.ok{background:#E3EFDC;color:var(--deep)}
+.status.obs{background:#F3EBD7;color:#7A5B12}
+.spec-green{background:var(--green);border-radius:8px;padding:22px 24px;color:var(--cream)}
+.spec-head{font-family:var(--display);font-weight:900;font-size:clamp(28px,4.4vw,46px);line-height:1.02;text-transform:uppercase;text-shadow:4px 4px 0 var(--deep)}
+.spec-script{font-family:var(--script);font-weight:500;font-size:clamp(28px,4vw,40px);color:#fff;line-height:1.1}
+.spec-cond{font-family:var(--condensed);font-size:clamp(34px,5vw,56px);line-height:.98;text-transform:uppercase;color:#F8ECD0;text-shadow:5px 5px 0 #3C4830}
+.spec-body{font-family:var(--body);font-size:15px;max-width:62ch}
+.spec-body .w{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:8px}
+
+/* devices */
+.dev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.dev{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.dev .demo{height:170px;position:relative;background:var(--green);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.dev .demo canvas{position:absolute;inset:0;width:100%;height:100%}
+.dev .txt{padding:14px 16px 16px}
+.dev .txt p{font-size:13.5px;margin:0 0 6px}
+.dev .txt ul{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--muted)}
+.badge{width:118px;height:118px;border-radius:50%;background:#92A43A;border:5px solid #F4F4F0;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-12deg);color:#FDF6E3;font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:1;text-shadow:2px 2px 0 #3C4830;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.badge small{font-size:12px;letter-spacing:.03em;margin-bottom:4px}
+.badge span{font-size:28px}
+.sticker{background:var(--cream);color:var(--deep);font-family:var(--display);font-weight:900;font-size:22px;padding:18px 22px;border-radius:14px;border:7px solid #fff;box-shadow:6px 8px 0 rgba(31,36,25,.25);transform:rotate(-4deg);text-transform:uppercase;position:relative;z-index:1}
+.stamp{width:132px;height:132px;border-radius:50%;border:3px solid rgba(255,255,255,.55);display:flex;align-items:center;justify-content:center;position:relative;z-index:1;transform:rotate(-14deg)}
+.stamp::before{content:"";position:absolute;inset:8px;border-radius:50%;border:1.5px solid rgba(255,255,255,.45)}
+.stamp span{font-weight:800;font-size:12px;letter-spacing:.14em;color:rgba(255,255,255,.75);text-align:center;line-height:1.4;text-transform:uppercase}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:#FBF9F5}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;white-space:nowrap}
+
+/* layouts */
+.lay-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.lay{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px}
+.wire{background:var(--green);border-radius:4px;position:relative;margin-bottom:12px;overflow:hidden}
+.wire .b{position:absolute;border:1.5px dashed rgba(255,255,255,.8);border-radius:3px;color:#fff;font-size:10.5px;font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center;padding:2px;line-height:1.2}
+.wire .b.p{background:rgba(228,216,192,.85);color:var(--ink);border-color:transparent}
+.lay h3{font-size:14px}
+.lay p{font-size:13px;color:var(--muted);margin:0}
+
+/* checklist */
+.req{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;padding:0;margin:0;list-style:none}
+.req li{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-size:13.5px}
+.req li b{display:block;font-size:13.5px}
+footer{padding:40px 0 56px;font-size:12.5px;color:var(--muted)}
+footer p{max-width:none}
+@media (max-width:640px){
+  .type-row{grid-template-columns:1fr;gap:10px}
+  header.top{padding:40px 0 60px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Visual identity breakdown · 2020 rebrand</p>
+    <h1>Kem Tràng Tiền<br>Since 1958</h1>
+    <p class="tag">Hương vị vượt thời gian</p>
+    <p class="intro">Every element of the identity Kem Tràng Tiền launched in summer 2020, documented from kemtrangtien.vn, current campaign visuals and press coverage. Colour values are sampled from published visuals. The logo and illustrations are the brand owner's artwork and are not redrawn here.</p>
+    <div class="facts">
+      <div class="fact"><b>Launched</b><span>Summer 2020</span></div>
+      <div class="fact"><b>Agency</b><span>Athenar</span></div>
+      <div class="fact"><b>Flagship</b><span>35 Tràng Tiền, Hà Nội</span></div>
+      <div class="fact"><b>Replaced</b><span>Reddish-brown signage, brown cone icon</span></div>
+    </div>
+  </div>
+  <canvas id="torn-top" aria-hidden="true"></canvas>
+</header>
+
+<main class="wrap">
+
+<section id="system">
+  <div class="sec-h"><span class="n">01</span><h2>The system in one view</h2></div>
+  <p>The identity rests on one idea: Hanoi memory, delivered fresh. A single saturated green carries the brand. Kraft paper, ink sketches of old Hanoi and torn-paper collage carry the heritage. Bold capitals and a handwritten script carry the voice.</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Element</th><th>What it is</th><th>Where it appears</th></tr></thead>
+      <tbody>
+        <tr><td>Logo</td><td>Emblem (a half-eaten ice-cream bar, per the agency) above the wordmark "KEM TRÀNG TIỀN" and "SINCE 1958"</td><td>Signage, packaging, wooden sticks, all visuals</td></tr>
+        <tr><td>Tagline</td><td>"Hương vị vượt thời gian" (flavour beyond time), set in script</td><td>Storefront fascia, hero visuals, under the lockup</td></tr>
+        <tr><td>Brand green</td><td>One mid green, linked to cốm, the brand's first flavour</td><td>Store exterior and interior, backgrounds, cups, labels</td></tr>
+        <tr><td>Kraft paper</td><td>Unbleached paper stock chosen to recall the subsidy era (thời bao cấp)</td><td>Stick wrappers, boxes, gift sets</td></tr>
+        <tr><td>Hanoi sketches</td><td>Black ink line drawings: the 35 Tràng Tiền façade, street rows, vendors</td><td>Packaging, faded texture on green backgrounds</td></tr>
+        <tr><td>Paper collage</td><td>Torn paper, cut-out stickers, newspaper scraps, postmarks</td><td>Social posts, web banners, campaign key visuals</td></tr>
+        <tr><td>Authenticity marks</td><td>Logo and QR code on pack, logo branded on the wooden stick</td><td>All retail product</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="logo">
+  <div class="sec-h"><span class="n">02</span><h2>Logo usage</h2></div>
+  <p>Use only the official files supplied by Công ty Cổ phần Kem Tràng Tiền. Observed usage in published material:</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Version</th><th>Colour</th><th>Background</th><th>Seen on</th></tr></thead>
+      <tbody>
+        <tr><td>Full lockup, stacked</td><td>White</td><td>Brand green</td><td>Hero visuals, storefront fascia</td></tr>
+        <tr><td>Full lockup, stacked</td><td>Dark ink or green</td><td>Kraft, cream</td><td>Stick wrappers, gift boxes</td></tr>
+        <tr><td>Compact lockup (emblem + wordmark, small)</td><td>White</td><td>Brand green</td><td>Top-centre of web banners</td></tr>
+        <tr><td>Emblem alone</td><td>White on green / branded into wood</td><td>Green panels, wooden stick</td><td>Shop pillars, signage blades, stick</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note" style="margin-top:14px"><strong>Not public:</strong> vector master files, clear-space rule, minimum size and forbidden uses. Request the brand guideline from the brand owner before producing any material that carries the logo.</p>
+</section>
+
+<section id="colour">
+  <div class="sec-h"><span class="n">03</span><h2>Colour</h2></div>
+  <p class="note"><strong>Sampled values.</strong> Hex codes below are measured from kemtrangtien.vn visuals (flat areas, averaged). Official Pantone and CMYK references are not published. Confirm with the brand owner before print.</p>
+
+  <p class="group-label">Core brand colours</p>
+  <div class="sw-grid" id="core"></div>
+
+  <p class="group-label">Heritage and paper</p>
+  <div class="sw-grid" id="heritage"></div>
+
+  <p class="group-label">Product line accent (example: matcha range)</p>
+  <div class="sw-grid" id="product"></div>
+
+  <p class="group-label">Observed balance in key visuals</p>
+  <div class="ratio" role="img" aria-label="Approximate colour balance: green 60 percent, paper and kraft 25 percent, ink and deep green 10 percent, product accent 5 percent">
+    <div style="flex:60;background:#5E9C4F;color:#fff">Green 60%</div>
+    <div style="flex:25;background:#E4D8C0;color:#1F2419">Paper / kraft 25%</div>
+    <div style="flex:10;background:#3C7424;color:#fff">Ink 10%</div>
+    <div style="flex:5;background:#92A43A"></div>
+  </div>
+  <p class="legend">Estimated from the hero and banner visuals. Product photography and props sit on top of this base.</p>
+</section>
+
+<section id="type">
+  <div class="sec-h"><span class="n">04</span><h2>Typography</h2></div>
+  <p>Four voices: bold capitals for names, a handwritten script for feeling, a condensed display for product campaigns, and a clean sans for reading. Only the web body font is confirmed in the site code. The others are identified by observation; substitutes below are Google Fonts with full Vietnamese diacritic support.</p>
+
+  <div class="type-row">
+    <div class="lbl">
+      <span class="status obs">Observed</span>
+      <h3>Headline capitals</h3>
+      <p>Heavy geometric sans, all caps, tight leading. Cream fill with a hard deep-green offset shadow on green.</p>
+      <p><b>Substitute:</b> Montserrat Black 900</p>
+    </div>
+    <div class="spec-green">
+      <div class="spec-head">Kem xôi<br>Tràng Tiền</div>
+      <div class="spec-script" style="margin-top:6px">Dẻo mềm nếp xôi</div>
+    </div>
+  </div>
+
+  <div class="type-row">
+    <div class="lbl">
+      <span class="status obs">Observed</span>
+      <h3>Script</h3>
+      <p>Monoline handwritten script with long entry strokes. Used for the tagline and one-line product benefits, always under a capitals headline.</p>
+      <p><b>Substitute:</b> Dancing Script 500</p>
+    </div>
+    <div class="spec-green" style="background:#fff;border:1px solid var(--line)">
+      <div class="spec-script" style="color:var(--green);font-size:clamp(32px,4.6vw,48px)">Hương vị vượt thời gian</div>
+    </div>
+  </div>
+
+  <div class="type-row">
+    <div class="lbl">
+      <span class="status obs">Observed</span>
+      <h3>Condensed display</h3>
+      <p>Tall heavy capitals for new-product campaigns, with a dark offset shadow. Paired with circular badges.</p>
+      <p><b>Substitute:</b> Anton</p>
+    </div>
+    <div class="spec-green" style="background:#DCE3D2">
+      <div class="spec-cond">Kem trà xanh<br>Socola</div>
+    </div>
+  </div>
+
+  <div class="type-row">
+    <div class="lbl">
+      <span class="status ok">Confirmed in site CSS</span>
+      <h3>Body and web</h3>
+      <p>Montserrat, sans-serif fallback. Product names on the site are set in capitals.</p>
+    </div>
+    <div class="spec-body">
+      <p style="margin:0">Không phải Phở, cũng chẳng phải cốm, kem Tràng Tiền là thứ đặc sản riêng có của Thủ đô. Ăn kem ốc quế rồi dạo quanh hồ Gươm.</p>
+      <div class="w"><span style="font-weight:400">Regular 400</span><span style="font-weight:600">SemiBold 600</span><span style="font-weight:800">ExtraBold 800</span><span style="font-weight:800;text-transform:uppercase">KEM HỘP CỐM 95G</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="devices">
+  <div class="sec-h"><span class="n">05</span><h2>Graphic devices</h2></div>
+  <p>The demos below show the technique only, with neutral shapes. Campaign visuals combine three to five of these devices around one product.</p>
+  <div class="dev-grid">
+    <div class="dev">
+      <div class="demo"><canvas id="d-torn" aria-hidden="true"></canvas></div>
+      <div class="txt"><h3>Torn-paper frame</h3>
+        <p>Off-white paper with rough torn edges frames the green field on two or more sides. Crumpled paper and newspaper scraps fill the bottom edge.</p>
+        <ul><li>Paper colour #F5F0ED with grey crease shading</li><li>Edges irregular, never straight cuts</li></ul></div>
+    </div>
+    <div class="dev">
+      <div class="demo"><div class="sticker">Cut-out</div></div>
+      <div class="txt"><h3>Sticker cut-outs</h3>
+        <p>Photos of products, hands and Hanoi props are cut out with a thick white or cream outline and a soft drop shadow, as if stuck on.</p>
+        <ul><li>Outline 2–3% of the image width</li><li>Slight rotation, overlapping the frame edge</li></ul></div>
+    </div>
+    <div class="dev">
+      <div class="demo" style="background:#DCE3D2"><div class="badge"><small>Hương vị</small><span>Mới</span></div></div>
+      <div class="txt"><h3>Circular badges</h3>
+        <p>Solid circles with a light rim carry "Hương vị mới" and the price. Tilted 10–15°, overlapping the headline.</p>
+        <ul><li>Fill in the product accent colour</li><li>Price always written in full: "Giá chỉ 15.000 VNĐ"</li></ul></div>
+    </div>
+    <div class="dev">
+      <div class="demo"><canvas id="d-sketch" aria-hidden="true"></canvas><div class="stamp"><span>Postmark<br>device</span></div></div>
+      <div class="txt"><h3>Sketch texture and postmarks</h3>
+        <p>Ink sketches of Hanoi street fronts sit on the green at low opacity as a texture. Circular rubber-stamp marks with the shop name and address add a letter-and-parcel feel.</p>
+        <ul><li>Line art at roughly 10–20% opacity on green</li><li>Sketches are the brand's artwork: use supplied files</li></ul></div>
+    </div>
+  </div>
+
+  <p class="group-label">Recurring props and photography</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Motif</th><th>Role</th></tr></thead>
+      <tbody>
+        <tr><td>35 Tràng Tiền façade</td><td>Brand home. Appears as sketch on pack and as storefront photo in banners</td></tr>
+        <tr><td>Nón lá, đòn gánh street vendor</td><td>Old-Hanoi street life, as illustrated stickers</td></tr>
+        <tr><td>Xích lô, Tháp Rùa, Hồ Gươm</td><td>Landmarks that place the product in Hanoi</td></tr>
+        <tr><td>Old newspaper clippings</td><td>Time and memory; collage filler at the bottom edge</td></tr>
+        <tr><td>Lotus leaf, cốm, sticky rice, coconut</td><td>Ingredient cues for traditional flavours</td></tr>
+        <tr><td>Hand holding the product</td><td>Product shot style: real hand, bitten bar, cut out with outline</td></tr>
+        <tr><td>Tea hills, mist, flying leaves</td><td>Product-line scenery (matcha range); photographic, not collage</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="packaging">
+  <div class="sec-h"><span class="n">06</span><h2>Packaging</h2></div>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Part</th><th>Treatment</th></tr></thead>
+      <tbody>
+        <tr><td>Base</td><td>Kraft paper, matte, with a faint radial sunburst in a lighter tone</td></tr>
+        <tr><td>Illustration</td><td>Black ink sketch of the Tràng Tiền street front across the lower half</td></tr>
+        <tr><td>Logo</td><td>Full stacked lockup, top centre, dark ink</td></tr>
+        <tr><td>Product label</td><td>Framed rectangle in brand green outline: "KEM TRÀNG TIỀN" small, flavour name large, English name below</td></tr>
+        <tr><td>Product window</td><td>Product photo or cut-out of the bar, colour matched to the flavour</td></tr>
+        <tr><td>Stick</td><td>Wooden stick with the emblem branded in</td></tr>
+        <tr><td>Authenticity</td><td>Logo plus QR code on pack, to tell genuine product from copies</td></tr>
+        <tr><td>Cups (chè, kem xôi)</td><td>White cup with a green band; product name in script, sketch of the street in the band</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="layouts">
+  <div class="sec-h"><span class="n">07</span><h2>Layout templates</h2></div>
+  <p>Three formats recur on kemtrangtien.vn and the brand's social channels.</p>
+  <div class="lay-grid">
+    <div class="lay">
+      <div class="wire" style="aspect-ratio:1920/1563">
+        <div class="b" style="left:33%;top:22%;width:34%;height:28%">Emblem</div>
+        <div class="b" style="left:22%;top:53%;width:56%;height:12%">Wordmark + Since 1958</div>
+        <div class="b" style="left:28%;top:68%;width:44%;height:7%">Tagline (script)</div>
+        <div class="b p" style="left:0;top:0;width:22%;height:30%">Prop sticker</div>
+        <div class="b p" style="right:0;top:12%;width:20%;height:40%">Product in hand</div>
+        <div class="b p" style="left:0;bottom:0;width:100%;height:16%">Torn paper + newspaper</div>
+      </div>
+      <h3>Brand hero · 1920 × 1563</h3>
+      <p>Centred lockup on green. Collage stickers frame all four sides. Used for mobile hero and social.</p>
+    </div>
+    <div class="lay">
+      <div class="wire" style="aspect-ratio:1920/550">
+        <div class="b p" style="left:0;top:0;width:28%;height:100%">Store photo</div>
+        <div class="b p" style="left:30%;top:8%;width:22%;height:86%">Product cut-out</div>
+        <div class="b" style="left:62%;top:8%;width:8%;height:18%">Logo</div>
+        <div class="b" style="left:55%;top:40%;width:28%;height:50%">Headline + script</div>
+        <div class="b p" style="right:0;top:0;width:14%;height:100%">Landmark</div>
+      </div>
+      <h3>Web banner · 1920 × 550</h3>
+      <p>Read left to right: place, product, promise, landmark. Small logo above the headline.</p>
+    </div>
+    <div class="lay">
+      <div class="wire" style="aspect-ratio:1920/1563;background:#C9D5BC">
+        <div class="b" style="left:4%;top:38%;width:40%;height:42%;color:var(--ink);border-color:var(--ink)">Product name, condensed caps</div>
+        <div class="b" style="left:30%;top:30%;width:12%;height:15%;border-radius:50%;color:var(--ink);border-color:var(--ink)">Badge</div>
+        <div class="b" style="left:26%;top:76%;width:15%;height:13%;border-radius:50%;color:var(--ink);border-color:var(--ink)">Price</div>
+        <div class="b p" style="left:46%;top:25%;width:48%;height:68%">Product + packs</div>
+      </div>
+      <h3>Product launch · 1920 × 1563</h3>
+      <p>Headline left, product right, two badges bridging them. Scenery replaces collage.</p>
+    </div>
+  </div>
+</section>
+
+<section id="copy">
+  <div class="sec-h"><span class="n">08</span><h2>Copy rules</h2></div>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Rule</th><th>Example from the brand</th></tr></thead>
+      <tbody>
+        <tr><td>Vietnamese first</td><td>All visuals and product names in Vietnamese; English only as a pack subtitle</td></tr>
+        <tr><td>Name + promise</td><td>Capitals product name, then a two to four word script line: "Kem xôi Tràng Tiền / Dẻo mềm nếp xôi"</td></tr>
+        <tr><td>Short benefit tags</td><td>"Vỏ giòn", "Thơm matcha" placed beside the product</td></tr>
+        <tr><td>Heritage stated plainly</td><td>"Since 1958", the 35 Tràng Tiền address, "Thức uống di sản"</td></tr>
+        <tr><td>Product naming</td><td>Format + flavour + size in capitals: "KEM HỘP ĐẬU XANH 95G"</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="missing">
+  <div class="sec-h"><span class="n">09</span><h2>Not available publicly</h2></div>
+  <p>Request these from Công ty Cổ phần Kem Tràng Tiền before producing material in this identity:</p>
+  <ul class="req">
+    <li><b>Logo master files</b>Vector lockups, emblem, mono versions</li>
+    <li><b>Logo rules</b>Clear space, minimum size, misuse</li>
+    <li><b>Official colour specs</b>Pantone, CMYK, RGB</li>
+    <li><b>Typeface names and licences</b>Headline, script and display faces</li>
+    <li><b>Illustration library</b>Façade, street and vendor sketches; postmark</li>
+    <li><b>Packaging dielines</b>Wrappers, boxes, cups</li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>Prepared by BeLuxCham as a reference, from public sources: kemtrangtien.vn, campaign visuals published by the brand, The Leader (theleader.vn) on the Athenar rebrand, VnEconomy on authenticity marks. Kem Tràng Tiền, its logo and illustrations belong to Công ty Cổ phần Kem Tràng Tiền.</p>
+</footer>
+
+<script>
+const swatches = {
+  core: [
+    {n:"Tràng Tiền Green", h:"#5E9C4F", r:"Primary. Backgrounds, storefront, cups, labels. Linked to cốm.", lg:true},
+    {n:"Deep Green", h:"#3C7424", r:"Headline offset shadow and outline; green text on light grounds."},
+    {n:"Cốm Leaf", h:"#78A044", r:"Secondary highlight in headline shading and ingredient cues."},
+    {n:"Headline Cream", h:"#FCF8D0", r:"Headline fill on green. Warmer than white."},
+    {n:"White", h:"#FFFFFF", r:"Logo on green, sticker outlines, script tagline."}
+  ],
+  heritage: [
+    {n:"Kraft", h:"#E4D8C0", r:"Packaging base and gift boxes."},
+    {n:"Aged Kraft", h:"#B0A494", r:"Shadows and sunburst on kraft."},
+    {n:"Torn Paper", h:"#F5F0ED", r:"Collage frame, crumpled paper."},
+    {n:"Sketch Ink", h:"#1F2419", r:"Line illustrations, logo on kraft, body text."}
+  ],
+  product: [
+    {n:"Matcha Olive", h:"#92A43A", r:"Badge fill and pack accent for the matcha line."},
+    {n:"Forest Ink", h:"#3C4830", r:"Offset shadow under condensed headlines."},
+    {n:"Mist Cream", h:"#F8ECD0", r:"Condensed headline fill."}
+  ]
+};
+function rgb(h){const n=parseInt(h.slice(1),16);return `${n>>16}, ${(n>>8)&255}, ${n&255}`}
+for(const [k,list] of Object.entries(swatches)){
+  const el=document.getElementById(k);
+  list.forEach((s,i)=>{
+    const d=document.createElement('div');d.className='sw';
+    const border = s.h==="#FFFFFF"||s.h==="#FCF8D0"||s.h==="#F5F0ED"||s.h==="#F8ECD0" ? 'border-bottom:1px solid #D9D2C4;' : '';
+    d.innerHTML=`<div class="chip${s.lg?' lg':''}" style="background:${s.h};${border}"></div>
+      <div class="meta"><span class="name">${s.n}</span><code>${s.h}</code><code>RGB ${rgb(s.h)}</code>
+      <span class="role">${s.r}</span><button class="copy" id="copy-${k}-${i}" type="button" data-hex="${s.h}">Copy hex</button></div>`;
+    el.appendChild(d);
+  });
+}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('.copy'); if(!b) return;
+  try{await navigator.clipboard.writeText(b.dataset.hex);b.textContent='Copied';}
+  catch(err){b.textContent=b.dataset.hex;}
+  setTimeout(()=>{b.textContent='Copy hex'},1400);
+});
+
+// seeded random so edges stay the same on each load
+function rng(seed){return()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646}}
+function fit(c){const r=c.getBoundingClientRect();const dpr=window.devicePixelRatio||1;c.width=Math.max(1,r.width*dpr);c.height=Math.max(1,r.height*dpr);const x=c.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);return [x,r.width,r.height]}
+function tornEdge(x,w,y0,amp,rand,dir){ // dir 1: fill below
+  x.beginPath();x.moveTo(0,y0);
+  for(let px=0;px<=w;px+=6){x.lineTo(px,y0+(rand()-.5)*amp*2)}
+  x.lineTo(w,dir>0?y0+400:y0-400);x.lineTo(0,dir>0?y0+400:y0-400);x.closePath();
+}
+function drawTop(){
+  const c=document.getElementById('torn-top');const [x,w,h]=fit(c);const r=rng(7);
+  x.clearRect(0,0,w,h);x.fillStyle='#F7F3EE';tornEdge(x,w,h*.55,5,r,1);x.fill();
+}
+function drawTorn(){
+  const c=document.getElementById('d-torn');const [x,w,h]=fit(c);const r=rng(21);
+  x.clearRect(0,0,w,h);
+  // grain on green
+  for(let i=0;i<500;i++){x.fillStyle=`rgba(255,255,255,${r()*.06})`;x.fillRect(r()*w,r()*h,1.5,1.5)}
+  // bottom torn paper, two layers
+  x.save();x.shadowColor='rgba(0,0,0,.25)';x.shadowBlur=8;x.shadowOffsetY=-2;
+  x.fillStyle='#E9E3DC';tornEdge(x,w,h*.68,7,r,1);x.fill();
+  x.fillStyle='#F5F0ED';tornEdge(x,w,h*.80,6,r,1);x.fill();x.restore();
+  // left torn panel
+  x.save();x.shadowColor='rgba(0,0,0,.25)';x.shadowBlur=8;x.shadowOffsetX=2;
+  x.fillStyle='#F5F0ED';x.beginPath();x.moveTo(0,0);
+  for(let py=0;py<=h;py+=6){x.lineTo(w*.14+(r()-.5)*12,py)}
+  x.lineTo(0,h);x.closePath();x.fill();x.restore();
+  // creases
+  x.strokeStyle='rgba(120,110,100,.25)';x.lineWidth=1;
+  for(let i=0;i<10;i++){x.beginPath();const sx=r()*w,sy=h*.82+r()*h*.15;x.moveTo(sx,sy);x.lineTo(sx+(r()-.5)*60,sy+(r()-.5)*20);x.stroke()}
+}
+function drawSketch(){
+  const c=document.getElementById('d-sketch');const [x,w,h]=fit(c);const r=rng(3);
+  x.clearRect(0,0,w,h);x.strokeStyle='rgba(31,36,25,.18)';x.lineWidth=1.1;
+  // generic row of street-front boxes drawn with jittered lines
+  const jl=(a,b,c2,d)=>{x.beginPath();x.moveTo(a+(r()-.5)*2,b+(r()-.5)*2);x.lineTo(c2+(r()-.5)*2,d+(r()-.5)*2);x.stroke()};
+  let px=-10;
+  while(px<w){const bw=40+r()*50,bh=60+r()*70,top=h-bh;
+    jl(px,h,px,top);jl(px,top,px+bw,top);jl(px+bw,top,px+bw,h);
+    for(let k=0;k<3;k++){const wy=top+12+k*22;if(wy>h-14)break;jl(px+8,wy,px+bw-8,wy);jl(px+8,wy+12,px+bw-8,wy+12);}
+    px+=bw;}
+}
+function drawAll(){drawTop();drawTorn();drawSketch()}
+drawAll();
+let t;window.addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(drawAll,120)});
+document.fonts && document.fonts.ready.then(drawAll);
+</script>
+</body>
+</html>
